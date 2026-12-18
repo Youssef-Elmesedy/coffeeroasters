@@ -1,18 +1,318 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tailwind Starter</title>
+  <title>coffeeroasters</title>
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Fraunces:wght@700;900&display=swap"
+    rel="stylesheet">
+  <style>
+    .font-display {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+
+    .font-body {
+      font-family: 'Barlow', system-ui, sans-serif;
+    }
+  </style>
 </head>
-<body class="min-h-screen flex items-center justify-center bg-base-200">
-  <div class="card bg-base-100 shadow-md w-80">
-    <div class="card-body">
-      <h1 class="card-title text-2xl">Hello Tailwind</h1>
-      <button class="btn btn-primary">Start</button>
-    </div>
+
+<body class="bg-[#FEFCF7] text-[#333D4B] font-body antialiased">
+  <div class="w-full max-w-360 mx-auto px-6 md:px-10 lg:px-20">
+
+    <!-- ================= HEADER & HERO ================= -->
+    <header class="pt-8 md:pt-10 lg:pt-11">
+      <div class="flex flex-col items-center gap-6 md:flex-row md:justify-between md:gap-0">
+        <a href="#" class="shrink-0">
+          <!-- Header Logo Slot -->
+          <img src="Images/Logo/Logo.svg" alt="coffeeroasters logo" class="h-6.5 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="flex flex-wrap justify-center items-center gap-6 sm:gap-8">
+            <li><a href="#"
+                class="text-[#83888F] text-[12px] font-bold uppercase tracking-[0.92px] hover:text-[#333D4B] transition-colors">Home</a>
+            </li>
+            <li><a href="aboutUs.html"
+                class="text-[#83888F] text-[12px] font-bold uppercase tracking-[0.92px] hover:text-[#333D4B] transition-colors">About
+                Us</a></li>
+            <li><a href="#"
+                class="text-[#83888F] text-[12px] font-bold uppercase tracking-[0.92px] hover:text-[#333D4B] transition-colors">Create
+                Your Plan</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <section
+        class="relative mt-8 md:mt-10 lg:mt-11 overflow-hidden rounded-[10px] bg-[#16191D] bg-[url('Images/background/Bitmap.png')] bg-cover bg-no-repeat bg-position-[72%_center] md:bg-position-[68%_center] lg:bg-position-[right_center]">
+        <div aria-hidden="true"
+          class="pointer-events-none absolute inset-0 bg-linear-to-r from-[#0B0D0F]/90 via-[#0B0D0F]/65 to-[#0B0D0F]/15 lg:via-[#0B0D0F]/55 lg:to-transparent">
+        </div>
+
+        <div class="relative z-10 px-6 py-24 md:px-14 md:py-24 lg:px-21.25 lg:py-29.25">
+          <div class="max-w-123.25 flex flex-col items-center text-center md:items-start md:text-left">
+            <h1
+              class="font-display text-[#FEFCF7] text-[40px] font-black leading-none tracking-[-0.02em] md:text-[48px] lg:text-[72px] lg:leading-18">
+              Great coffee<br>made simple.
+            </h1>
+            <p
+              class="mt-6 md:mt-6 lg:mt-8 max-w-111.25 text-[#FEFCF7]/80 text-[15px] font-normal lg:text-[16px] lg:leading-6.5">
+              Start your mornings with the world's best coffees. Try our expertly curated artisan coffees from our best
+              roasters delivered directly to your door, at your schedule.
+            </p>
+            <a href="#create-plan"
+              class="mt-8 md:mt-10 inline-flex items-center justify-center rounded-md bg-[#0E8784] px-8 py-4 font-display text-[18px] font-black leading-6.25 text-[#FEFCF7] hover:bg-[#66D2CF] transition-colors">
+              Create your plan
+            </a>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <!--  MAIN -->
+    <main class="flex flex-col">
+
+      <!-- 1. OUR COLLECTION (Mobile/Tablet: 1st, Desktop: 2nd) -->
+      <section class="order-1 lg:order-2 pt-28 md:pt-32 lg:pt-44">
+        <div class="relative text-center">
+          <h2
+            class="font-display font-black lowercase text-[40px] sm:text-[72px] md:text-[96px] lg:text-[150px] leading-none tracking-[-0.02em] bg-linear-to-b from-[#83888F]/45 to-[#FEFCF7] bg-clip-text text-transparent select-none">
+            our collection
+          </h2>
+
+          <div
+            class="relative z-10 -mt-3 sm:-mt-8 md:-mt-12 lg:-mt-16 grid grid-cols-1 lg:grid-cols-4 gap-12 md:gap-8 lg:gap-7.5 lg:px-6">
+            <!-- Gran Espresso -->
+            <article
+              class="flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-6 md:gap-9 lg:gap-17.75">
+              <div class="w-50 md:w-63.75 lg:w-full shrink-0 flex items-center justify-center min-h-37.5">
+                <img src="Images/Main/Coffee01.svg" alt="Gran Espresso" class="max-h-48.25 w-auto object-contain">
+              </div>
+              <div class="max-w-70.5">
+                <h3 class="font-display font-black text-[24px] leading-8 text-[#333D4B]">Gran Espresso</h3>
+                <p class="mt-4 md:mt-6 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+                  Light and flavorful blend with cocoa and black pepper for an intense experience.
+                </p>
+              </div>
+            </article>
+
+            <!-- Planalto -->
+            <article
+              class="flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-6 md:gap-9 lg:gap-17.75">
+              <div class="w-50 md:w-63.75 lg:w-full shrink-0 flex items-center justify-center min-h-37.5">
+                <img src="Images/Main/Collection Image.svg" alt="Planalto" class="max-h-48.25 w-auto object-contain">
+              </div>
+              <div class="max-w-70.5">
+                <h3 class="font-display font-black text-[24px] leading-8 text-[#333D4B]">Planalto</h3>
+                <p class="mt-4 md:mt-6 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+                  Brazilian dark roast with rich and velvety body, and hints of fruits and nuts.
+                </p>
+              </div>
+            </article>
+
+            <!-- Piccollo -->
+            <article
+              class="flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-6 md:gap-9 lg:gap-17.75">
+              <div class="w-50 md:w-63.75 lg:w-full shrink-0 flex items-center justify-center min-h-37.5">
+                <img src="Images/Main/Collection Image2.svg" alt="Piccollo" class="max-h-48.25 w-auto object-contain">
+              </div>
+              <div class="max-w-70.5">
+                <h3 class="font-display font-black text-[24px] leading-8 text-[#333D4B]">Piccollo</h3>
+                <p class="mt-4 md:mt-6 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+                  Mild and smooth blend featuring notes of toasted almond and dried cherry.
+                </p>
+              </div>
+            </article>
+
+            <!-- Danche -->
+            <article
+              class="flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-6 md:gap-9 lg:gap-17.75">
+              <div class="w-50 md:w-63.75 lg:w-full shrink-0 flex items-center justify-center min-h-37.5">
+                <img src="Images/Main/Collection Image3.svg" alt="Danche" class="max-h-48.25 w-auto object-contain">
+              </div>
+              <div class="max-w-70.5">
+                <h3 class="font-display font-black text-[24px] leading-8 text-[#333D4B]">Danche</h3>
+                <p class="mt-4 md:mt-6 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+                  Ethiopian hand-harvested blend densely packed with vibrant fruit notes.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. WHY CHOOSE US (Mobile/Tablet: 2nd, Desktop: 1st) -->
+      <section class="order-2 lg:order-1 pt-28 md:pt-36 lg:pt-48">
+        <div
+          class="rounded-[10px] bg-[#2C343E] px-6 pt-16 pb-140 md:px-14 md:pt-16 md:pb-90 lg:px-20 lg:pt-28 lg:pb-79.25 text-center text-[#FEFCF7]">
+          <h2 class="font-display font-black text-[28px] md:text-[32px] lg:text-[40px] leading-[1.2]">
+            Why choose us?
+          </h2>
+          <p
+            class="mt-6 lg:mt-8 max-w-135 mx-auto text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#FEFCF7]/80">
+            A large part of our role is choosing which particular coffees will be featured in our range. This means
+            working closely with the best coffee growers to give you a more impactful experience on every level.
+          </p>
+        </div>
+
+        <div
+          class="relative z-10 -mt-125 md:-mt-72.5 lg:-mt-57.5 px-6 md:px-14 lg:px-21.25 grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-7.5">
+          <!-- Best quality -->
+          <div
+            class="rounded-lg bg-[#0E8784] px-8 py-12 md:px-12 md:py-10 lg:px-10 lg:py-14 text-[#FEFCF7] flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-10 md:gap-14 lg:gap-14">
+            <div class="w-16 h-16 shrink-0 flex items-center justify-center">
+              <img src="Images/Icon/Shape.svg" alt="Best quality" class="w-14 h-14 object-contain">
+            </div>
+            <div>
+              <h3 class="font-display font-black text-[24px] leading-8">Best quality</h3>
+              <p
+                class="mt-4 md:mt-4 lg:mt-6 max-w-63.75 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#FEFCF7]/90">
+                Discover an endless variety of the world’s best artisan coffee from each of our roasters.
+              </p>
+            </div>
+          </div>
+
+          <!-- Exclusive benefits -->
+          <div
+            class="rounded-lg bg-[#0E8784] px-8 py-12 md:px-12 md:py-10 lg:px-10 lg:py-14 text-[#FEFCF7] flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-10 md:gap-14 lg:gap-14">
+            <div class="w-16 h-16 shrink-0 flex items-center justify-center">
+              <img src="Images/Icon/gift.svg" alt="Exclusive benefits" class="w-14 h-14 object-contain">
+            </div>
+            <div>
+              <h3 class="font-display font-black text-[24px] leading-8">Exclusive benefits</h3>
+              <p
+                class="mt-4 md:mt-4 lg:mt-6 max-w-63.75 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#FEFCF7]/90">
+                Special offers and swag when you subscribe, including 30% off your first shipment.
+              </p>
+            </div>
+          </div>
+
+          <!-- Free shipping -->
+          <div
+            class="rounded-lg bg-[#0E8784] px-8 py-12 md:px-12 md:py-10 lg:px-10 lg:py-14 text-[#FEFCF7] flex flex-col md:flex-row lg:flex-col items-center text-center md:text-left lg:text-center gap-10 md:gap-14 lg:gap-14">
+            <div class="w-16 h-16 shrink-0 flex items-center justify-center">
+              <img src="Images/Icon/Truck Icon.svg" alt="Free shipping" class="w-14 h-14 object-contain">
+            </div>
+            <div>
+              <h3 class="font-display font-black text-[24px] leading-8">Free shipping</h3>
+              <p
+                class="mt-4 md:mt-4 lg:mt-6 max-w-63.75 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#FEFCF7]/90">
+                We cover the cost and coffee is delivered fast. Peak freshness: guaranteed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. HOW IT WORKS -->
+      <section id="create-plan" class="order-3 pt-28 md:pt-36 lg:pt-48 pb-28 md:pb-36 lg:pb-48 lg:px-21.25">
+        <h2 class="font-display font-black text-[24px] leading-8 text-[#83888F] text-center md:text-left">
+          How it works
+        </h2>
+
+        <!-- Timeline (Tablet & Desktop) -->
+        <div class="hidden md:flex items-center relative mt-14 lg:mt-20 max-w-124.25 lg:max-w-190">
+          <div class="w-full h-0.5 bg-[#FDD6BA]"></div>
+          <span class="absolute left-0 w-7.75 h-7.75 rounded-full border-2 border-[#0E8784] bg-[#FEFCF7]"></span>
+          <span
+            class="absolute left-1/2 -translate-x-1/2 w-7.75 h-7.75 rounded-full border-2 border-[#0E8784] bg-[#FEFCF7]"></span>
+          <span class="absolute right-0 w-7.75 h-7.75 rounded-full border-2 border-[#0E8784] bg-[#FEFCF7]"></span>
+        </div>
+
+        <div
+          class="mt-14 md:mt-12 lg:mt-16 grid grid-cols-1 md:grid-cols-3 gap-14 md:gap-4 lg:gap-23.75 text-center md:text-left">
+          <div>
+            <span class="block font-display font-black text-[72px] leading-18 text-[#FDD6BA]">01</span>
+            <h3
+              class="mt-6 md:mt-10 lg:mt-9 font-display font-black text-[28px] lg:text-[32px] leading-8 lg:leading-9 text-[#333D4B] max-w-63.75 mx-auto md:mx-0">
+              Pick your coffee
+            </h3>
+            <p
+              class="mt-6 md:mt-10 lg:mt-10 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+              Select from our evolving range of artisan coffees. Our beans are ethically sourced and we pay fair prices
+              for them. There are new coffees in all profiles every month for you to try out.
+            </p>
+          </div>
+
+          <div>
+            <span class="block font-display font-black text-[72px] leading-18 text-[#FDD6BA]">02</span>
+            <h3
+              class="mt-6 md:mt-10 lg:mt-9 font-display font-black text-[28px] lg:text-[32px] leading-8 lg:leading-9 text-[#333D4B] max-w-63.75 mx-auto md:mx-0">
+              Choose the frequency
+            </h3>
+            <p
+              class="mt-6 md:mt-10 lg:mt-10 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+              Customize your order frequency, quantity, even your roast style and grind type. Pause, skip or cancel your
+              subscription with no commitment through our online portal.
+            </p>
+          </div>
+
+          <div>
+            <span class="block font-display font-black text-[72px] leading-18 text-[#FDD6BA]">03</span>
+            <h3
+              class="mt-6 md:mt-10 lg:mt-9 font-display font-black text-[28px] lg:text-[32px] leading-8 lg:leading-9 text-[#333D4B] max-w-63.75 mx-auto md:mx-0">
+              Receive and enjoy!
+            </h3>
+            <p
+              class="mt-6 md:mt-10 lg:mt-10 text-[15px] lg:text-[16px] leading-6.25 lg:leading-6.5 text-[#333D4B]/85">
+              We ship your package within 48 hours, freshly roasted. Sit back and enjoy award-winning world-class
+              coffees curated to provide a distinct tasting experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-16 md:mt-12 lg:mt-16 text-center md:text-left">
+          <a href="#create-plan"
+            class="inline-flex items-center justify-center rounded-md bg-[#0E8784] px-8 py-4 font-display text-[18px] font-black leading-6.25 text-[#FEFCF7] hover:bg-[#66D2CF] transition-colors">
+            Create your plan
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER  -->
+    <footer
+      class="mb-14 md:mb-16 lg:mb-20 bg-[#2C343E] px-10 py-14 lg:px-21.25 lg:py-12 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-0">
+      <div class="flex flex-col lg:flex-row items-center gap-12 md:gap-8 lg:gap-25.75">
+        <a href="index.html" class="shrink-0 inline-flex items-center gap-2.5" aria-label="coffeeroasters">
+          <span
+            class="block h-6 w-6.5 bg-[#0E8784] mask-[url('Images/Logo/Logo.svg')] mask-no-repeat mask-[left_center] mask-[auto_100%] [-webkit-mask-image:url('Images/Logo/Logo.svg')] [-webkit-mask-repeat:no-repeat] [-webkit-mask-position:left_center] [-webkit-mask-size:auto_100%]"></span>
+
+          <span class="font-display font-black text-[22px] leading-none tracking-tight text-[#FEFCF7]">
+            coffeeroasters
+          </span>
+        </a>
+        <nav aria-label="Footer">
+          <ul
+            class="flex flex-col md:flex-row items-center gap-6 md:gap-8 text-[12px] font-bold uppercase tracking-[0.92px] text-[#83888F]">
+            <li><a href="#" class="hover:text-[#FEFCF7] transition-colors">Home</a></li>
+            <li><a href="aboutUs.html" class="hover:text-[#FEFCF7] transition-colors">About Us</a></li>
+            <li><a href="#" class="hover:text-[#FEFCF7] transition-colors">Create Your Plan</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="#" aria-label="Facebook" class="w-6 h-6 flex items-center justify-center">
+          <img src="Images/Icon/Path.svg" alt="Facebook" class="w-6 h-6 object-contain">
+        </a>
+        <a href="#" aria-label="Twitter" class="w-6 h-6 flex items-center justify-center">
+          <img src="Images/Icon/Path (1).svg" alt="Twitter" class="w-6 h-6 object-contain">
+        </a>
+        <a href="#" aria-label="Instagram" class="w-6 h-6 flex items-center justify-center">
+          <img src="Images/Icon/Shape2.svg" alt="Instagram" class="w-6 h-6 object-contain">
+        </a>
+      </div>
+    </footer>
+
   </div>
 </body>
+
 </html>
